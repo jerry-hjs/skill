@@ -17,7 +17,9 @@
 
 ### 平面設計
 
-#### 網頁與介面設計
+#### 網站設計
+
+##### 網頁與介面設計
 
 | 日期 | 技能 | 下載來源 | 版本 |
 | --- | --- | --- | --- |
@@ -26,13 +28,13 @@
 | 2026-12-10 | `hallmark` | [nutlope / GitHub](https://github.com/nutlope/hallmark/tree/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark) | 2.0.0 (`04977e1`) |
 | 2026-12-10 | `ui-ux-pro-max` | [NextLevelBuilder / GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/9ea32acb021f2a8cc1389cc941f9219c75d16e8e/.claude/skills/ui-ux-pro-max) | `9ea32ac` |
 
-#### 海報與靜態視覺
+##### 網站視覺素材
 
 | 日期 | 技能 | 下載來源 | 版本 |
 | --- | --- | --- | --- |
 | 2026-12-10 | `canvas-design` | [Anthropic / GitHub](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design) | `c82f95b` |
 
-#### 介面設計與驗收
+##### 介面設計與驗收
 
 | 日期 | 技能 | 下載來源 | 版本 |
 | --- | --- | --- | --- |
@@ -46,7 +48,7 @@
 | 2026-12-10 | `prototype` | [Emil Kowalski / GitHub](https://github.com/emilkowalski/skills/tree/1251a9da920a3bb161f5210fa812c0d5e3405712/skills/prototype) | `1251a9d` |
 | 2026-12-10 | `ask-sonner` | [Emil Kowalski / GitHub](https://github.com/emilkowalski/skills/tree/1251a9da920a3bb161f5210fa812c0d5e3405712/skills/ask-sonner) | `1251a9d` |
 
-#### 網頁動效與互動
+##### 網頁動效與互動
 
 | 日期 | 技能 | 下載來源 | 版本 |
 | --- | --- | --- | --- |
@@ -61,7 +63,7 @@
 | 2026-12-10 | `remove-animations` | [Emil Kowalski / GitHub](https://github.com/emilkowalski/skills/tree/1251a9da920a3bb161f5210fa812c0d5e3405712/skills/remove-animations) | `1251a9d` |
 | 2026-12-10 | `review-animations` | [Emil Kowalski / GitHub](https://github.com/emilkowalski/skills/tree/1251a9da920a3bb161f5210fa812c0d5e3405712/skills/review-animations) | `1251a9d` |
 
-#### 流動介面與開發
+##### 流動介面與開發
 
 | 日期 | 技能 | 下載來源 | 版本 |
 | --- | --- | --- | --- |

@@ -23,6 +23,16 @@
 | --- | --- | --- | --- |
 | 2026-12-10 | `frontend-design` | [Anthropic / GitHub](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design) | `c82f95b` |
 
+#### 產品情境圖
+
+| 日期 | 技能 | 下載來源 | 版本 |
+| --- | --- | --- | --- |
+| 2026-12-10 | `scenario-product-shots` | [Scenario Labs / GitHub](https://github.com/scenario-labs/skills/tree/65cdc363ac004173c644c0758265946c1fcdef22/skills/scenario-product-shots) | `65cdc36` |
+| 2026-12-10 | `scenario` | [Scenario Labs / GitHub](https://github.com/scenario-labs/skills/tree/65cdc363ac004173c644c0758265946c1fcdef22/skills/scenario) | `65cdc36` |
+| 2026-12-10 | `scenario-image` | [Scenario Labs / GitHub](https://github.com/scenario-labs/skills/tree/65cdc363ac004173c644c0758265946c1fcdef22/skills/scenario-image) | `65cdc36` |
+| 2026-12-10 | `scenario-image-editing` | [Scenario Labs / GitHub](https://github.com/scenario-labs/skills/tree/65cdc363ac004173c644c0758265946c1fcdef22/skills/scenario-image-editing) | `65cdc36` |
+| 2026-12-10 | `scenario-asset-analysis` | [Scenario Labs / GitHub](https://github.com/scenario-labs/skills/tree/65cdc363ac004173c644c0758265946c1fcdef22/skills/scenario-asset-analysis) | `65cdc36` |
+
 ### 外貿業務員
 
 #### 客戶開發與背調

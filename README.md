@@ -1,33 +1,45 @@
 # skill
 
-## Codex 技能安裝來源
+## Victoria Star · Codex 技能安裝來源
 
 
-每次安裝或更新技能後，按主要用途加入對應分類，記低技能名稱、實際下載來源、版本或 Git commit 同日期。
+每次安裝或更新技能後，先按適用崗位分類，再按主要用途分組。適合多個崗位嘅技能放入「跨崗位通用」。每筆紀錄記低技能名稱、實際下載來源、版本或 Git commit 同日期。
 
-### 規劃與方案評估
+### 平面設計
 
-| 日期 | 技能 | 下載來源 | 版本 |
-| --- | --- | --- | --- |
-| 2026-12-09 | `grill-me` | [來源](https://github.com/mattpocock/skills/tree/1fffdf0c54d934d4cde43044cdf7477ec5284dfd/skills/productivity/grill-me) | 1fffdf0 |
-| 2026-12-09 | `grilling` | [來源](https://github.com/mattpocock/skills/tree/1fffdf0c54d934d4cde43044cdf7477ec5284dfd/skills/productivity/grilling) | 1fffdf0 |
+專用技能待補充。
 
-### 外貿 · 客戶開發與背調
+### 外貿業務員
+
+#### 客戶開發與背調
 
 | 日期 | 技能 | 下載來源 | 版本 |
 | --- | --- | --- | --- |
 | 2026-12-09 | `foreign-trade-leads` | [來源](https://clawhub.ai/api/v1/download?slug=foreign-trade-leads) | 1.0.0 |
 | 2026-12-09 | `trade-bg-check-advanced` | [來源](https://api.skillhub.cn/api/v1/download?slug=trade-bg-check-advanced&namespace=user_a80a7fe6) | 1.0.1 |
 
-### 外貿 · 詢盤、報價與郵件
+#### 詢盤、報價與郵件
 
 | 日期 | 技能 | 下載來源 | 版本 |
 | --- | --- | --- | --- |
 | 2026-12-09 | `trade-inquiry-agent` | [來源](https://clawhub.ai/api/v1/download?slug=trade-inquiry-agent) | 1.0.1 |
 | 2026-12-09 | `foreign-trade-email-writer` | [來源](https://api.skillhub.cn/api/v1/download?slug=foreign-trade-email-writer) | 2.1.0（安裝包標示） |
 
-### 外貿 · 單證審核
+#### 單證審核
 
 | 日期 | 技能 | 下載來源 | 版本 |
 | --- | --- | --- | --- |
 | 2026-12-09 | `check-trade-document-consistency` | [來源](https://api.skillhub.cn/api/v1/download?slug=check-trade-document-consistency) | 1.0.0 |
+
+### 自媒體運營
+
+專用技能待補充。
+
+### 跨崗位通用
+
+#### 規劃與方案評估
+
+| 日期 | 技能 | 下載來源 | 版本 |
+| --- | --- | --- | --- |
+| 2026-12-09 | `grill-me` | [來源](https://github.com/mattpocock/skills/tree/1fffdf0c54d934d4cde43044cdf7477ec5284dfd/skills/productivity/grill-me) | 1fffdf0 |
+| 2026-12-09 | `grilling` | [來源](https://github.com/mattpocock/skills/tree/1fffdf0c54d934d4cde43044cdf7477ec5284dfd/skills/productivity/grilling) | 1fffdf0 |

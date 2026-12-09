@@ -17,7 +17,11 @@
 
 ### 平面設計
 
-專用技能待補充。
+#### 網頁與介面設計
+
+| 日期 | 技能 | 下載來源 | 版本 |
+| --- | --- | --- | --- |
+| 2026-12-10 | `frontend-design` | [Anthropic / GitHub](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design) | `c82f95b` |
 
 ### 外貿業務員
 

@@ -22,6 +22,14 @@
 | 日期 | 技能 | 下載來源 | 版本 |
 | --- | --- | --- | --- |
 | 2026-12-10 | `frontend-design` | [Anthropic / GitHub](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design) | `c82f95b` |
+| 2026-12-10 | `unslop` | [heydamir / GitHub](https://github.com/heydamir/unslop/tree/8091f22aaf303843caf45528541f746b4767e3de/skills/unslop) | `8091f22` |
+| 2026-12-10 | `hallmark` | [nutlope / GitHub](https://github.com/nutlope/hallmark/tree/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark) | 2.0.0 (`04977e1`) |
+
+#### 海報與靜態視覺
+
+| 日期 | 技能 | 下載來源 | 版本 |
+| --- | --- | --- | --- |
+| 2026-12-10 | `canvas-design` | [Anthropic / GitHub](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design) | `c82f95b` |
 
 ### 外貿業務員
 

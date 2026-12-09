@@ -5,6 +5,16 @@
 
 每次安裝或更新技能後，先按適用崗位分類，再按主要用途分組。適合多個崗位嘅技能放入「跨崗位通用」。每筆紀錄記低技能名稱、實際下載來源、版本或 Git commit 同日期。
 
+### 必備 Skill
+
+適用於日常使用 AI 嘅通用技能。
+
+#### 技能搜尋
+
+| 日期 | 技能 | 下載來源 | 版本 |
+| --- | --- | --- | --- |
+| 2026-12-10 | `find-skills` | [Vercel Labs / GitHub](https://github.com/vercel-labs/skills/tree/b8bd9835b665fc434c9ed54247a5f320a4208707/skills/find-skills) | `b8bd983` |
+
 ### 平面設計
 
 專用技能待補充。
